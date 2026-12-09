@@ -1,6 +1,6 @@
 #!/bin/bash
-COLOR="#e49a6b"
-COLOR2="#566178"
+COLOR="#5FA8A0"
+COLOR2="#6B7A8A"
 # Get mute status
 mute_status=$(pactl get-sink-mute @DEFAULT_SINK@ | awk '{print $2}')
 
@@ -19,3 +19,4 @@ if pactl list sinks | grep -i "bluetooth\|bluez\|a2dp" > /dev/null; then
 else
     echo "%{F$COLOR} %{F-}${volume}"
 fi
+
